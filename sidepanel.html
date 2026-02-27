@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>目次</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1 id="panel-title">目次</h1>
+      <button id="refresh-btn" title="更新">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="23 4 23 10 17 10"></polyline>
+          <polyline points="1 20 1 14 7 14"></polyline>
+          <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+        </svg>
+      </button>
+    </header>
+
+    <div id="page-title-wrap">
+      <p id="page-title"></p>
+    </div>
+
+    <div id="content">
+      <div id="loading" class="state-message">
+        <div class="spinner"></div>
+        <span>読み込み中...</span>
+      </div>
+      <div id="empty" class="state-message hidden">
+        <span>見出しが見つかりませんでした</span>
+      </div>
+      <nav id="toc" class="hidden"></nav>
+    </div>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
